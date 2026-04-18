@@ -1,0 +1,699 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif
+}
+
+*{
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+.container{
+    max-width: 1000px;
+    margin: auto;
+}
+ul{
+    list-style: none;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.logo{
+    width:100px
+}
+
+.content-nav{
+    width: calc(100% - 100px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content-nav .links{
+    flex-grow: 1;
+}
+
+.content-nav .links ul{
+    display: flex;
+    gap:26px;
+    justify-content: center;
+}
+
+.content-nav .nav-end {
+    display: flex;
+    align-items: center;
+}
+
+.content-nav .nav-end ul a{
+    border-right: 1px solid #DAD8D8;
+    padding-right: 23PX;
+}
+
+
+nav .nav-end .phone i{
+    color:#B00000;
+}
+
+.phone{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 11px;
+}
+
+/* ----------القسم الثاني----- */
+#section-one , #section-two{
+    padding: 40px 0 ;;
+}
+#section-one .content-one{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+#section-one .content-left h1{
+    width: 205px;
+}
+
+#section-one .content-left p{
+    width: 410px;
+    color: #808080;
+    font-size: 15px;
+}
+
+#section-one .content-left .button{
+    display: flex;
+    gap:43px;
+    margin-top: 45px;
+}
+
+#section-one .content-left .button button{
+    color: #fff;
+    background-color: #B00000;
+    border-radius: 5px;
+    border: none;
+    padding: 11px;
+    box-shadow: 0px 1px 5px #B00000;
+}
+
+#section-one .content-left .button a{
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 13px;
+    padding: 11px;
+}
+
+/* القسم اليمين */
+.swiper.mySwiper{
+    padding-bottom: 20px;
+}
+.content-right , .content-right .mySwiper img{
+    width: 300px;
+}
+
+/* ---------القسم الثاني-------- */
+#section-two .content-two{
+    display: flex;
+    justify-content: space-between;
+}
+
+#section-two .content-two p{
+    width: 407px;
+    color: #18191F;
+    font-size: 12px;
+    line-height: 2;
+}
+
+#section-two .content-two div img{
+    width: 50%;
+}
+
+#section-two .content-two .content-img{
+    display: flex;
+    flex-direction: column;
+    margin-top: 28px;
+    gap:47px;
+}  
+
+/* -------------navigation------ */
+.content-swiper{
+    position: relative;
+}
+.swiper.mySwiper2{
+    position: static;
+}
+
+.swiper-button-next{
+    right: -50px!important;
+}
+
+.swiper-button-prev{
+    left:-50px!important;
+}
+/* ------------مبدئيا------------ */
+/* #section-two .content-two-bottom{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 55px;
+
+} 
+
+ #section-two .content-two-bottom .swiper-slide div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: calc(100% / 4 - 30px);
+} */
+
+ #section-two .mySwiper2{
+    margin-top: 55px;
+ }
+
+ #section-two .swiper-slide {
+        text-align: center;
+ }
+
+
+#section-two .swiper-slide img{
+    width:60px;
+}
+
+#section-two .swiper-slide h2{
+    font-size: 16px;
+}
+
+#section-two .swiper-slide p{
+    width: 222px;
+    font-size: 13px;
+}
+
+/* ----------القسم الثالث------ */
+#section-three .title{
+    text-align: center;
+}
+
+#section-three .title h2{
+    max-width: 317px;
+    margin: auto;
+}
+
+#section-three .title p{
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+#section-three .switch{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    margin-bottom: 42px;
+}
+
+#section-three .switch .monthly{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#section-three .switch .monthly span , #section-three .switch .yearly span {
+    font-size: 14px;
+}
+
+#section-three .switch .input{
+    width: 56px;
+    height: 30px;
+    background-color: #B00000;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+}
+
+#section-three .switch .circul{
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+#section-three .switch .yearly{
+    display: flex;
+    gap: 10px;
+}
+
+#section-three .switch .yearly .discount{
+   border-radius: 9px;
+    font-size: 8px;
+    background-color: #FFE87A;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+
+}
+
+#section-three .tabs{
+    display: flex;
+    justify-content: center;
+    gap: 264px;
+}
+
+hr{
+    width: 50%;
+    /*لازم أعطيه طول لاقدر لونو*/
+    height: 2px;     
+    margin-top: 3px;
+    background: linear-gradient(to right, #B00000 50%, #C4C4C4 50%);
+    border: none;
+
+}
+
+#section-three .section3-bottom {
+    display: flex;
+    gap: 73px;
+    margin-top: 84px;
+}
+
+#section-three .section3-bottom div{
+    border: 2px solid #C4C4C4;
+    border-radius: 27px;
+    padding: 5px 22px;
+}
+
+#section-three .section3-bottom div h2{
+    font-size: 19px;
+}
+
+#section-three .section3-bottom div p{
+    font-size: 12px;
+}
+
+#section-three .section3-bottom div span{
+    font-weight: 700;
+    font-size: 24px;
+}
+#section-three .section3-bottom div .per{
+    font-size: 12px;
+    margin-top: 0px;
+}
+
+#section-three .section3-bottom div button{
+    padding: 12px;
+    border-radius: 11px;
+    width: 100%;
+    text-align: center;
+    background: #fff;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 19px;
+}
+
+#section-three .section3-bottom div li{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+#section-three .section3-bottom div li P{
+    color:#808080;
+}
+
+/* --------القسم الرابع------- */
+#section-four .card1{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 214px;
+    top: 162px;
+}
+
+#section-four{
+    padding: 60px 42px;
+}
+
+#section-four .section4{
+    position: relative;
+}
+
+
+#section-four .image{
+    width: 61px;
+    position: absolute;
+    left: 71px;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+#section-four .title h2{
+    width: 231px;
+}
+
+#section-four .title p{
+    font-size: 13px;
+}
+
+#section-four .title {
+    position: absolute;
+    left: 90px;
+}
+
+/* ///////card1////// */
+#section-four .card1 {
+box-shadow: 0px 1px 5px rgb(0 0 0 / 36%);
+  border-radius: 5px;
+  width: 255px;
+  padding: 10px 30px;
+  position: absolute;
+  top: 146px;
+  left: 171px;
+}
+
+
+#section-four .card1 img{
+    width: 95px;
+}
+
+#section-four .card1 .card-p1{
+    width: 224px;
+    line-height: 1.5;
+    font-size: 12px;
+}
+
+#section-four .card1 span{
+    font-weight: 800;
+}
+
+#section-four .card1 .card-p2{
+    font-size: 11px;
+    color: #969BAB;
+}
+
+/* ///////card2/////// */
+
+#section-four .card2{
+    box-shadow: 0px 1px 5px rgb(0 0 0 / 36%);
+
+    border-radius: 5px;
+    width: 315px;
+    padding: 10px 30px;
+    position: absolute;
+    right: 226px;
+    top: 54px;
+}
+
+#section-four .card2 img{
+    width: 79px;
+}
+
+#section-four .card2 .card-p1{
+    width: 243px;
+    line-height: 1.5;
+    font-size: 12px;
+}
+
+#section-four .card2 span{
+    font-weight: 800;
+}
+
+#section-four .card2 .card-p2{
+    font-size: 11px;
+    color: #969BAB;
+}
+
+/* ---------card3-------- */
+
+#section-four .card3{
+    box-shadow: 0px 1px 5px rgb(0 0 0 / 36%);
+
+    border-radius: 5px;
+    width: 265px;
+    padding: 10px 30px;
+    position: absolute;
+    right: 228px;
+    top: 334px;
+   
+}
+
+#section-four .card3 img{
+    width: 79px;
+}
+
+#section-four .card3 .card-p1{
+    width: 243px;
+    line-height: 1.5;
+    font-size: 12px;
+}
+
+#section-four .card3 span{
+    font-weight: 800;
+}
+
+#section-four .card3 .card-p2{
+    font-size: 11px;
+    color: #969BAB;
+}
+
+/* -----------القسم الخامس-------- */
+#section-five {
+    padding: 40px 0;
+    margin-top: 445px;
+
+}
+
+#section-five .content-five{
+    display: flex;
+    justify-content: space-between;
+}
+
+#section-five .content-five .title{
+    padding-top: 17px;
+}
+
+
+#section-five .content-five h2{
+    width: 231px;
+}
+
+
+#section-five .content-five p{
+    width: 317px;
+    color: #18191F;
+    font-size: 12px;
+    line-height: 2;
+}
+
+#section-five .content-five .images{
+    display: flex;
+}
+
+
+#section-five .content-five div img{
+    width: 50%;
+}
+
+#section-five .content-five .content-img{
+    display: flex;
+    flex-direction: column;
+    margin-top: 28px;
+    gap:47px;
+}
+
+/* ----------القسم السادس--------- */
+
+#section-six .content-six{
+    background-color: #F7FAFE;
+    padding: 40px 0;
+    text-align: center;
+    position: relative;
+}
+
+#section-six .content-six .img1{
+    width: 38px;
+    position: absolute;
+    right: -12px;
+    top: 235px;
+}
+
+#section-six .content-six .img2{
+    width: 25px;
+    position: absolute;
+    top: -14px;
+    left: 361px;
+}
+
+#section-six .content-six .img3{
+    width: 25px;
+    position: absolute;
+    left: -6px;
+    bottom: 27px;
+}
+
+
+
+
+#section-six .content-six h2{
+    max-width: 570px;
+    margin: auto;
+    margin-bottom: 26px;
+    font-size: 45px;
+    font-weight: 600;
+   
+}
+
+#section-six .content-six .btn{
+    max-width: 168px;
+    margin: auto;
+   
+}
+
+#section-six .content-six button{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    border-radius: 9px;
+    background-color: #B00000;
+    border: none;
+    padding: 3px 9px;
+}
+
+#section-six .content-six button i{
+    font-size: 20px;
+}
+
+/* ----------footer------ */
+footer{
+    padding: 40px 0;
+    padding-bottom: 70px;
+    background-color: #B00000;
+    color: #fff;
+    margin-top: 58px;
+}
+
+footer .row{
+    display: flex;
+}
+.col1{
+    padding-top: 20px;
+}
+.col1 img{
+    width: 52px;
+    margin-bottom: 10px;
+}
+footer .row .col1 , footer .row .col2 , footer .row .col3 , footer .row .col4 ,  footer .row .col5  {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+footer ul{
+    list-style: none;
+    padding-left: 0;
+    font-size: 10px;
+
+}
+
+footer li{
+    margin-bottom:18px;
+}
+
+footer .col1 p{
+    font-size: 10px;
+    width: 188px;
+    line-height: 1.5;
+}
+
+footer .col1 .social{
+    margin-top: auto;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+
+.footer-bottom{
+    margin-top: 43px;
+    font-size: 11px;
+
+}
+
+/* -----------------start responsive ------- */
+
+@media(max-width:500px) {
+    nav ul {
+        display:none;
+    }
+    .content-one{
+        flex-direction: column;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav {
+    display: flex
+}
+.logo{
+    width: 100px
+}
+.logo img{
+    width: 100%
+}
